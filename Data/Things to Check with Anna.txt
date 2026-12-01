@@ -18,6 +18,20 @@ Referenced in section 9 of "SPH Activity Master List - Reference.md".
 OPEN
 ====
 
+[2026-12-01] Outdoor Learning Mornings 2027 - venues to book or confirm
+  Six new sessions added (presenter Jane Gulliver, 10:00 am-12:00 pm):
+    9 Mar 2027   South Gloucestershire  Savages Wood - Caroline to book
+    21 Apr 2027  Bristol                Blaise Castle
+    18 May 2027  Gloucestershire        Robinswood Country Park - Caroline to
+                                        book the base camp area
+    24 Jun 2027  Somerset               Ash Millennium Woods
+    21 Sep 2027  Bath and NE Somerset   TBC - Tracy Graham to confirm location
+    13 Oct 2027  North Somerset         TBC
+  The Sep and Oct sessions sit on the 2027-2028 RP1 sheet, so they are not
+  on the dashboard yet.
+  Needed: confirmation that the two bookings are made, and venues for
+  21 Sep and 13 Oct.
+
 [2026-10-27] Developing an Early Years Curriculum - 23 Oct 2026
   Postponed: the presenter was unable to run it. Was Fri 23 Oct 2026, in RP1.
   The 30 Apr 2027 repeat of this session is unaffected.
