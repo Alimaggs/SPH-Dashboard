@@ -253,6 +253,11 @@ entirely.
 **Sharing a view** — filters are written into the URL, so a filtered view can be
 copied out of the address bar and sent to a colleague.
 
+**Tools menu** — a drop-down in the header linking to the team's other tools,
+each opening in a new tab. So far: IDACI postcode lookup
+(https://idaci.beyth.co.uk/). To add one, copy its `<a role="menuitem">` line in
+`#toolsMenu` in `src/dashboard.template.html` and rebuild.
+
 **Other** — light/dark theme toggle, `/` to jump to search, `Esc` to close the
 detail panel, and a print stylesheet that drops the controls and prints the list.
 
