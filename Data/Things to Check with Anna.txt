@@ -18,6 +18,13 @@ Referenced in section 9 of "SPH Activity Master List - Reference.md".
 OPEN
 ====
 
+[2026-12-15] Creative Mathematics Study Day at Sefton Park School - 15 Jan 2027
+  Postponed. Was Fri 15 Jan 2027, in RP2 (presenter Julian Swindale).
+  Hoping to reschedule for May 2027, but no firm date yet.
+  Needed: the new date, so the row can be re-dated and moved to RP3 (tags
+  re-suffixed, Status back to Scheduled), and the course page and anyone
+  already booked updated.
+
 [2026-12-01] Outdoor Learning Mornings 2027 - venues to book or confirm
   Six new sessions added (presenter Jane Gulliver, 10:00 am-12:00 pm):
     9 Mar 2027   South Gloucestershire  Savages Wood - Caroline to book
